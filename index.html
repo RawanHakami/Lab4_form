@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Great Auto Parts - Order Form</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f3f3f3;
+        }
+
+        .container {
+            width: 55%;
+            margin: 40px auto;
+            background-color: white;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            padding: 12px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        textarea {
+            height: 180px;
+            resize: vertical;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #999;
+            outline: none;
+        }
+
+        input[type="submit"] {
+            margin-top: 20px;
+            background-color: black;
+            color: white;
+            border: none;
+            padding: 14px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #333;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+    <h1>Great Auto Parts - Order Form</h1>
+
+    <form>
+
+        <label>First Name:</label>
+        <input type="text" placeholder="Enter your first name">
+
+        <label>Last Name:</label>
+        <input type="text" placeholder="Enter your last name">
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email address">
+
+        <label>Phone number:</label>
+        <input type="tel" placeholder="Enter your phone number">
+
+        <label>Make:</label>
+        <input type="text" placeholder="Make">
+
+        <label>Model:</label>
+        <input type="text" placeholder="Model">
+
+        <label>Year:</label>
+        <input type="number" placeholder="Year">
+
+        <label>Date:</label>
+        <input type="date">
+
+        <label>Spare Part:</label>
+        <input type="text" placeholder="Enter the spare part you need">
+
+        <label>Quantity:</label>
+        <input type="number" placeholder="Enter the quantity of the spare part you need">
+
+        <label>Comment:</label>
+        <textarea placeholder="Enter your comment"></textarea>
+
+
+        <input type="submit" value="Submit">
+
+    </form>
+</div>
+
+</body>
+</html>
